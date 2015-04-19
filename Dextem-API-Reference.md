@@ -5,7 +5,7 @@
 
 ## AssemblyProcessor
 
-Processes <assembly> nodes. This class cannot be inherited.
+Processes &lt;assembly&gt; nodes. This class cannot be inherited.
 
 
 
@@ -114,7 +114,7 @@ The string representing the resultant Markdown.
 
 ## DocumentProcessor
 
-Processes <doc> nodes. This class cannot be inherited.
+Processes &lt;doc&gt; nodes. This class cannot be inherited.
 
 
 
@@ -130,7 +130,7 @@ Creates a new instance of DocumentProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <doc> element.
+Executes processing of the current &lt;doc&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -147,7 +147,7 @@ The updated processing context.
 
 ## ExceptionProcessor
 
-Processes <exception> nodes. This class cannot be inherited.
+Processes &lt;exception&gt; nodes. This class cannot be inherited.
 
 
 
@@ -163,7 +163,7 @@ Creates a new instance of ExceptionProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <exception> element.
+Executes processing of the current &lt;exception&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -203,7 +203,7 @@ The updated processing context.
 
 ## MemberNameProcessor
 
-Processes the name of <member> nodes. This class cannot be inherited.
+Processes the name of &lt;member&gt; nodes. This class cannot be inherited.
 
 
 
@@ -219,7 +219,7 @@ Creates a new instance of MemberNameProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes name processing of the current <member> element.
+Executes name processing of the current &lt;member&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -236,7 +236,7 @@ The updated processing context.
 
 ## MemberProcessor
 
-Processes <member> nodes. This class cannot be inherited.
+Processes &lt;member&gt; nodes. This class cannot be inherited.
 
 
 
@@ -252,7 +252,7 @@ Creates a new instance of MemberProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <member> element.
+Executes processing of the current &lt;member&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -269,7 +269,7 @@ The updated processing context.
 
 ## MembersProcessor
 
-Processes <members> nodes. This class cannot be inherited.
+Processes &lt;members&gt; nodes. This class cannot be inherited.
 
 
 
@@ -285,7 +285,7 @@ Creates a new instance of MembersProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <members> element.
+Executes processing of the current &lt;members&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -302,7 +302,7 @@ The updated processing context.
 
 ## MethodTypeProcessor
 
-Controls name processing of method 'M:' and type 'T:' <member> nodes. This class cannot be inherited.
+Controls name processing of method 'M:' and type 'T:' &lt;member&gt; nodes. This class cannot be inherited.
 
 
 
@@ -318,7 +318,7 @@ Creates a new instance of MethodTypeProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes name processing of the curernt method 'M:' or type 'T:' <member> element.
+Executes name processing of the curernt method 'M:' or type 'T:' &lt;member&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -335,7 +335,7 @@ The updated processing context.
 
 ## ParameterProcessor
 
-Processes <param> nodes. This class cannot be inherited.
+Processes &lt;param&gt; nodes. This class cannot be inherited.
 
 
 
@@ -351,7 +351,7 @@ Creates a new instance of ParameterProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <param> element.
+Executes processing of the current &lt;param&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -415,7 +415,7 @@ Set up this ProcessorRegistry instance. Override this method in derived classes 
 
 ## RemarksProcessor
 
-Processes <remarks> nodes. This class cannot be inherited.
+Processes &lt;remarks&gt; nodes. This class cannot be inherited.
 
 
 
@@ -431,7 +431,7 @@ Creates a new instance of RemarksProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <remarks> element.
+Executes processing of the current &lt;remarks&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -448,7 +448,7 @@ The updated processing context.
 
 ## ReturnsProcessor
 
-Processes <returns> nodes. This class cannot be inherited.
+Processes &lt;returns&gt; nodes. This class cannot be inherited.
 
 
 
@@ -464,7 +464,7 @@ Creates a new instance of ReturnsProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <returns> element.
+Executes processing of the current &lt;returns&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -481,7 +481,7 @@ The updated processing context.
 
 ## SummaryProcessor
 
-Processes <summary> nodes. This class cannot be inherited.
+Processes &lt;summary&gt; nodes. This class cannot be inherited.
 
 
 
@@ -497,7 +497,7 @@ Creates a new instance of SummaryProcessor using the given ProcessorRegistry.
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <summary> element.
+Executes processing of the current &lt;summary&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -514,7 +514,7 @@ The updated processing context.
 
 ## TypeParameterProcessor
 
-Processes <typeparam> nodes. This class cannot be inherited.
+Processes &lt;typeparam&gt; nodes. This class cannot be inherited.
 
 
 
@@ -530,7 +530,7 @@ Creates a new instance of TypeParameterProcessor using the given ProcessorRegist
 
 ### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
 
-Executes processing of the current <typeparam> element.
+Executes processing of the current &lt;typeparam&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -563,3 +563,4 @@ Casts the current XNode to an XElement node and returns the result.
 ###### Returns
 
 The XElement instance.
+
