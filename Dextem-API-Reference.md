@@ -19,16 +19,16 @@ Creates a new instance of AssemblyProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current root element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -52,16 +52,16 @@ Assigns the given ProcessorRegistry instance.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 The base Process implementation. This is generally called on return from inside a Process implementation.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The updated StringWriter instance. |
-| root | *Unknown type*<br>The processed element. |
-| context | *Unknown type*<br>The updated context. |
+| writer | *System.IO.StringWriter*<br>The updated StringWriter instance. |
+| root | *System.Xml.Linq.XElement*<br>The processed element. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The updated context. |
 
 ###### Returns
 
@@ -128,16 +128,16 @@ Creates a new instance of DocumentProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;doc&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -161,16 +161,16 @@ Creates a new instance of ExceptionProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;exception&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -184,16 +184,16 @@ The interface from which all element processors are derived.
 
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 When implemented, executes processing of the current root element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -217,16 +217,16 @@ Creates a new instance of MemberNameProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes name processing of the current &lt;member&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -250,16 +250,16 @@ Creates a new instance of MemberProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;member&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -283,16 +283,16 @@ Creates a new instance of MembersProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;members&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -316,16 +316,16 @@ Creates a new instance of MethodTypeProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes name processing of the curernt method 'M:' or type 'T:' &lt;member&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -349,16 +349,16 @@ Creates a new instance of ParameterProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;param&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -429,16 +429,16 @@ Creates a new instance of RemarksProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;remarks&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -462,16 +462,16 @@ Creates a new instance of ReturnsProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;returns&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -495,16 +495,16 @@ Creates a new instance of SummaryProcessor using the given ProcessorRegistry.
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;summary&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
@@ -528,16 +528,16 @@ Creates a new instance of TypeParameterProcessor using the given ProcessorRegist
 | registry | *Dextem.ProcessorRegistry*<br>The ProcessorRegistry instance to use. |
 
 
-### Process(System.IO.StringWriter,System.Xml.Linq.XElement,System.Collections.Generic.Dictionary{System.Xml.Linq.XName,System.String})
+### Process(writer, root, context)
 
 Executes processing of the current &lt;typeparam&gt; element.
 
 ###### Parameter
 | Name | Description |
 | ---- | ----------- |
-| writer | *Unknown type*<br>The current StringWriter to use. |
-| root | *Unknown type*<br>The current root element to process. |
-| context | *Unknown type*<br>The current processing context. |
+| writer | *System.IO.StringWriter*<br>The current StringWriter to use. |
+| root | *System.Xml.Linq.XElement*<br>The current root element to process. |
+| context | *System.Collections.Generic.Dictionary&lt;System.Xml.Linq.XName, System.String&gt;*<br>The current processing context. |
 
 ###### Returns
 
