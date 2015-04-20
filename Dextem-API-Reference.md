@@ -81,7 +81,7 @@ The default Dextem XML-to-Markdown converter.
 
 
 
-### Constructor
+### Constructor()
 
 Creates a new DextemConverter instance.
 
@@ -318,7 +318,7 @@ Creates a new instance of MethodTypeProcessor using the given ProcessorRegistry.
 
 ### Process(writer, root, context)
 
-Executes name processing of the curernt method 'M:' or type 'T:' &lt;member&gt; element.
+Executes name processing of the current method 'M:' or type 'T:' &lt;member&gt; element.
 
 ###### Parameter
 | Name | Description |
@@ -372,7 +372,7 @@ Provides registration and resolution of IElementProcessors. Inherit from this cl
 
 
 
-### Constructor
+### Constructor()
 
 Creates a new ProcessorRegistry instance.
 
@@ -407,7 +407,7 @@ The IElementProcessor instance. Returns null if a registered processor for the g
 
 
 
-### Setup
+### Setup()
 
 Set up this ProcessorRegistry instance. Override this method in derived classes to set up custom registration.
 
